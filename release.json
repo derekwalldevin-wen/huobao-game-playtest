@@ -1,32 +1,7 @@
 {
-  "date": "2026-10-28",
-  "kind": "web-playtest",
-  "sourceRepository": "private",
-  "sourceBranch": "task/battle-ui-v2-signature-integration-20260929",
-  "sourceSha": "87614f65d379d317877a5582cc283c855fe87f7a",
-  "music": "standalone BGM omitted under existing public policy; film audio and CC0 SFX retained",
-  "updates": [
-    "menu-only startup",
-    "on-demand selection, story, deck and actual battle assets",
-    "28 WebP runtime copies with preserved PNG masters"
-  ],
-  "startup": {
-    "imageFiles": 11,
-    "imageBytes": 1568974,
-    "previousImageFiles": 339,
-    "previousImageBytes": 73654286
-  },
-  "validation": {
-    "typecheck": "passed",
-    "releaseBuild": "passed",
-    "releaseAssetCheck": "passed",
-    "tests": {
-      "failed": 1,
-      "passed": 1179,
-      "total": 1180,
-      "knownFailure": "legacy compact/v07 policy requires at least one win"
-    }
-  },
+  "sourceSha": "591f83e19d87f714cb91f25cce09fc9167f3abde",
+  "releaseDate": "2026-12-02",
+  "validation": "targeted properties and main-path smoke only; human acceptance pending",
   "files": [
     {
       "path": ".nojekyll",
@@ -112,6 +87,11 @@
       "path": "assets/archive-journey-v1/treasure.webp",
       "bytes": 273690,
       "sha256": "d0786493c75c622a233b12912df6347b122b79ec3ecf1fc74911cb8070bed137"
+    },
+    {
+      "path": "assets/ArtifactCase-D4VooHg0.js",
+      "bytes": 35810,
+      "sha256": "a1f7ea5f6d383f163d847c983bd8d47cc95d8c3e34c8dc52e5ff7cbc508765e3"
     },
     {
       "path": "assets/artifacts-v02/jade_cong.webp",
@@ -1107,6 +1087,11 @@
       "path": "assets/battle-visual-v1/web-sd/characters/guru/animation/idle/003@sd.png",
       "bytes": 14137,
       "sha256": "348b9847ea420ca17eeca54e38802595d9cfc957bf6aa237c5e9a56a08a25713"
+    },
+    {
+      "path": "assets/BattleScene-BGkXpBUy.js",
+      "bytes": 113977,
+      "sha256": "698ed4a0f8699032549dfb909d023b9700ff67204441c782b4982b0b6f59a0c4"
     },
     {
       "path": "assets/canon-act1-v1/chief-idle.webp",
@@ -3459,6 +3444,11 @@
       "sha256": "ed2c0c3db31be80c78ebbbd3f0a62cbc1f6d493c0783501f63ad33de883112b4"
     },
     {
+      "path": "assets/HeroSelectScene-DuodNEgT.js",
+      "bytes": 5553,
+      "sha256": "650c68552208e9bccc36d57db227585ea88fa6bf2d611801da8952abaf669c21"
+    },
+    {
       "path": "assets/main-BT4C15nJ.js",
       "bytes": 1955884,
       "sha256": "bc598be8e2f27a45327bf808b3db79947d8d0ca56847158dd7e90f790934b515"
@@ -3467,6 +3457,11 @@
       "path": "assets/main-BX2c39qr.js",
       "bytes": 1963632,
       "sha256": "fe88fb645fce6a4c7cf05ac6aa5ad97c7f936d33012d541d741dea3c597abf9a"
+    },
+    {
+      "path": "assets/main-C0K_PYZe.js",
+      "bytes": 1736314,
+      "sha256": "c81c5c69c7fa826929234af012ee41865cfd91fad3ff27972a6d9de3cc6a0a80"
     },
     {
       "path": "assets/main-CbQPMyBL.css",
@@ -5704,6 +5699,11 @@
       "sha256": "c7ccdb7043954ae7fc63f0316e40351188da6a52ea213f87278243db3f7e59bf"
     },
     {
+      "path": "assets/RunScene-BRdA-LrM.js",
+      "bytes": 77564,
+      "sha256": "4170c788f32cc8c2f409b8c5a5918195adefcc2c864cbf2e6fc3d132abdff171"
+    },
+    {
       "path": "assets/runtime-webp-v1/004fda2bc785071f.webp",
       "bytes": 290762,
       "sha256": "19ba4eee67d85bb6258a6f2f8e6ee0b3064f80aae17b95fcb14cf3e11e2aa37f"
@@ -6726,7 +6726,7 @@
     {
       "path": "index.html",
       "bytes": 1911,
-      "sha256": "1028a26f860558a92196357e45d6f700871c7450734349eff2d54c978c527807"
+      "sha256": "78b6267b4cc78c1813f76697bb9644b329831cad2f2b2ee94ed4690376749dc4"
     },
     {
       "path": "opening-loader.css",

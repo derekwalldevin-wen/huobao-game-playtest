@@ -1,7 +1,7 @@
 {
-  "sourceSha": "591f83e19d87f714cb91f25cce09fc9167f3abde",
+  "sourceSha": "444b7f436bf242730250e206fd9b8432c453f13b",
   "releaseDate": "2026-12-02",
-  "validation": "targeted properties and main-path smoke only; human acceptance pending",
+  "validation": "Menu, archives, transfer, hero selection and practice battle smoke; bounded asset properties.",
   "files": [
     {
       "path": ".nojekyll",
@@ -6726,12 +6726,37 @@
     {
       "path": "index.html",
       "bytes": 1911,
-      "sha256": "78b6267b4cc78c1813f76697bb9644b329831cad2f2b2ee94ed4690376749dc4"
+      "sha256": "440bdff45ef11aafc21cff13cd1bff71cf2ad59b097c79a96fa97cb968154dcd"
     },
     {
       "path": "opening-loader.css",
       "bytes": 3748,
       "sha256": "44ea2621d43dd138c0574c4bc5cb56fc79142b4415785c9c79a4735a9aa8fcdd"
+    },
+    {
+      "path": "assets/ArtifactCase-BDeX5CgY.js",
+      "bytes": 35810,
+      "sha256": "b8c171ae893c22f0e4fac82a10a2c0b3fe05633528a5601aed7aa66371dffb48"
+    },
+    {
+      "path": "assets/BattleScene-D4JGOBl4.js",
+      "bytes": 113977,
+      "sha256": "12debac336e80dfd7bef5f9248217407724250a0e703fab28cec9231014e3782"
+    },
+    {
+      "path": "assets/HeroSelectScene-DBy7NFki.js",
+      "bytes": 5553,
+      "sha256": "daf131234818bc2c444af7102618edf6c292d39d217bbe32a4425892cfecfe14"
+    },
+    {
+      "path": "assets/main-Broqx8Yo.js",
+      "bytes": 1736563,
+      "sha256": "9a59426e8df622ec5ac380b6ca08b4aacf17acd45a7a5a8b8a4430adf3df83cd"
+    },
+    {
+      "path": "assets/RunScene-CiXcROvD.js",
+      "bytes": 77564,
+      "sha256": "40d546327b05cca9d4e9a7715678cf6cd3ad0ede650f8c643b14a25b4fbd228c"
     }
   ]
 }
